@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | M Rossy F.y</title>
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0f172a; /* Warna background gelap modern */
+      color: #f1f5f9;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    /* Container Utama */
+    .card {
+      background: #1e293b;
+      width: 100%;
+      max-width: 600px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    /* Header & Foto */
+    .header {
+      background: linear-gradient(135deg, #6366f1, #a855f7);
+      height: 120px;
+      position: relative;
+    }
+
+    .profile-img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #1e293b;
+      position: absolute;
+      bottom: -65px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #334155;
+    }
+
+    /* Konten */
+    .content {
+      padding: 80px 30px 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    /* Bio Data Grid */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      text-align: left;
+      margin-top: 25px;
+      background: rgba(255,255,255,0.03);
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    .info-item label {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #6366f1;
+      font-weight: bold;
+      margin-bottom: 2px;
+    }
+
+    .info-item p {
+      font-size: 14px;
+    }
+
+    /* List Hobi & Skill */
+    .tags-container {
+      margin-top: 25px;
+      text-align: left;
+    }
+
+    h3 {
+      font-size: 16px;
+      margin-bottom: 12px;
+      border-left: 4px solid #6366f1;
+      padding-left: 10px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tag {
+      background: #334155;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      transition: 0.3s;
+    }
+
+    .tag:hover {
+      background: #6366f1;
+    }
+
+    /* Social Buttons */
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      text-decoration: none;
+      color: white;
+      background: #334155;
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      flex: 1;
+    }
+
+    .btn:hover {
+      background: #6366f1;
+      transform: translateY(-3px);
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .info-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Bagian Atas -->
+    <div class="header">
+      <img src="https://www.google.com/imgres?q=foto%20valentino%20rossi&imgurl=https%3A%2F%2Fblue.kumparan.com%2Fimage%2Fupload%2Ffl_progressive%2Cfl_lossy%2Cc_fill%2Cf_auto%2Cq_auto%3Abest%2Cw_640%2Fv1574228509%2Fslnkdtb4vprsu9uj0ezi.jpg&imgrefurl=https%3A%2F%2Fkumparan.com%2Fkumparansport%2Fmari-berharap-agar-valentino-rossi-tak-mengomel-melulu-di-motogp-2020-1sHyKPhb05c&docid=2i1rebmiqDChxM&tbnid=3iBaL4e6IVcj4M&vet=12ahUKEwj7jMTFtNSUAxWX7TgGHfn-M44QnPAOegQIXBAB..i&w=640&h=896&hcb=2&ved=2ahUKEwj7jMTFtNSUAxWX7TgGHfn-M44QnPAOegQIXBAB" alt="M Rossy f.y F.y" class="profile-img">
+    </div>
+
+    <!-- Bagian Konten -->
+    <div class="content">
+      <h1>M Rossy F.y</h1>
+      <p class="subtitle">Student at SMK Muhammadiyah 3 Tangerang Selatan</p>
+
+      <!-- Sosial Media -->
+      <div class="social-links">
+        <a href="#" class="btn">Instagram</a>
+        <a href="#" class="btn">GitHub</a>
+        <a href="#" class="btn">YouTube</a>
+      </div>
+
+      <!-- Info Detail -->
+      <div class="info-grid">
+        <div class="info-item">
+          <label>Lahir</label>
+          <p>Tangsel, 15 Juni 2009</p>
+        </div>
+        <div class="info-item">
+          <label>Lokasi</label>
+          <p>Tangsel, ID</p>
+        </div>
+        <div class="info-item">
+          <label>Email</label>
+          <p>muhammadrossyfadliyanto@gmail.com</p>
+        </div>
+        <div class="info-item">
+          <label>Pekerjaan</label>
+          <p>Student / Developer</p>
+        </div>
+      </div>
+
+      <!-- Skill & Hobi -->
+      <div class="tags-container">
+        <h3>Keahlian</h3>
+        <div class="tags">
+          <span class="tag">HTML & CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">UI Design</span>
+          <span class="tag">Video Editing</span>
+        </div>
+
+        <h3>Hobi</h3>
+        <div class="tags">
+          <span class="tag">Programming</span>
+          <span class="tag">Drag race</span>
+          <span class="tag">Music</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
